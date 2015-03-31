@@ -10,9 +10,13 @@ Elever kommer troligen oftast vilja kunna kolla schemat, skolmaten och skoluppgi
 #Personas
 1.  Hasse är en pappa till sin 15 åriga son. Hans son ska börja gymnasiet efter sommaren och de vill kolla vad det finns för program på skolan. 
 
-2.  
+2.  Karl går på högskolan och ska göra en undersökning ang gymnasieskolor i Sverige.
 
+3. Sanna är 17 år och går i andra ring i samhällsklassen. 
+ 
 #Scenarios
-1.  Hasses son heter Carl och han är intresserad i Teknik. Så han vill kunna gå in på hemsidan och kolla upp Teknik programmet, vad det går ut på, ungefär vad man kommer lära sig och vad för lärare man kommer ha i sånna fall. 
+1.  Hasses son heter Carl och han är intresserad i Teknik. Så han vill kunna gå in på hemsidan och kolla upp Teknik programmet, vad det går ut på, ungefär vad man kommer lära sig och vilka lärare det är som jobbar på skolan. 
 
-2.  
+2.  Karl vill gå in på skolans hemsida och kunna läsa lite information om skolan och sedan kunna ringa upp de ifall han vill veta något mer. 
+
+3. Sanna vill kolla sitt schema så att hon vet när hennes lektion börjar.
