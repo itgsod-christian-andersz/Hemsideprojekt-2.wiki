@@ -1,6 +1,6 @@
 # Kundbeskrivning
 Skolan som jag har valt ska vara en Gymnasieskola. Det ska vara en liten skola med 300 elever. Det är en friskola.
-Riktningarna som finns är Teknik, Ekonomi, Samhälle, Natur och Design. 
+Riktningarna som finns är Teknik, Ekonomi, Samhälle, Natur, Design och Bygg.
 
 # Målgrupper
 De målgrupper som kommer använda sidan är elever, lärare, föräldrar och folk som kanske vill börja på skolan. 
